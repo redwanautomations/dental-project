@@ -154,6 +154,11 @@
         });
     }
     
+    const currentYear = document.getElementById('currentYear');
+    if (currentYear) {
+        currentYear.textContent = new Date().getFullYear();
+    }
+
     /* ---------- Console Welcome ---------- */
     console.log('%c The Dental Booth ', 'background: #C62828; color: white; font-size: 20px; padding: 10px;');
     console.log('%c Your Smile, Our Priority ', 'background: #F5C21B; color: #292522; font-size: 14px; padding: 5px;');
