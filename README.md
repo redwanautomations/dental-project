@@ -85,9 +85,8 @@ php -S localhost:8000
 - **Fonts:** Update font links in `index.html` head
 
 ### Google Maps Integration
-The map currently uses a placeholder embed. To use the exact location:
-1. Get the embed code from Google Maps for: https://maps.app.goo.gl/dvH8yURpbnhnjAeD8
-2. Replace the iframe `src` in the contact section of `index.html`
+The embedded map uses Google Maps address search with the clinic's exact supplied name and address. Directions links use the supplied short link: https://maps.app.goo.gl/dvH8yURpbnhnjAeD8
+For a specific place pin, replace the iframe `src` in the contact section of `index.html` with the embed code from Google Maps.
 
 ### Google Reviews Integration
 The reviews section is currently a placeholder. To add genuine reviews:
@@ -116,11 +115,10 @@ The reviews section is currently a placeholder. To add genuine reviews:
 ### Currently Active
 - ✅ WhatsApp linking (wa.me)
 - ✅ Telephone links (tel:)
-- ✅ Google Maps directions link
+- ✅ Google Maps directions link and address-based embedded map
 - ✅ Google Fonts (Playfair Display, Inter)
 
 ### Requires Configuration
-- ⏳ Google Maps embed (placeholder coordinates - needs exact location embed code)
 - ⏳ Google Reviews (requires Places API key and backend)
 
 ## Notes
@@ -132,4 +130,4 @@ The reviews section is currently a placeholder. To add genuine reviews:
 
 ## License
 
-© 2024 The Dental Booth. All rights reserved.
+© 2026 The Dental Booth. All rights reserved.
